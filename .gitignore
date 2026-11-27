@@ -1,0 +1,35 @@
+# Local captures, proprietary SDK/build outputs, and machine-specific state.
+.local/
+# Local working instructions and publication/session notes are not public docs.
+AGENTS.md
+PUBLICATION.md
+LOCAL_STATE.md
+HANDOFF.md
+# Publication scope: documentation and mod source only.
+tools/
+tests/
+research/
+.github/
+mod/**/tests/
+# Distribution archives are generated locally and reviewed separately for releases.
+*.zip
+*.pdb
+*.lib
+*.obj
+*.log
+*.pak
+*.dll
+*.exe
+*.uasset
+*.uexp
+*.etl
+*.csv
+*.jsonl
+__pycache__/
+*.py[cod]
+.venv/
+vendor/
+sdk/
+Output/
+Saved/
+Intermediate/

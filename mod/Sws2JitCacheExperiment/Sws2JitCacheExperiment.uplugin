@@ -1,0 +1,14 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "SubwaySim 2 JIT Cache Experiment",
+  "CreatedBy": "U-Bahn Sim Berlin",
+  "Description": "Opt-in experiment for the LuaJIT generated-code cache budget. Disabled in the Lua configuration by default.",
+  "Category": "Other",
+  "CanContainContent": true,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": true,
+  "Installed": false,
+  "EnabledByDefault": true
+}
