@@ -23,10 +23,12 @@ into `Documents\My Games\SubwaySim 2\Mods`, then launch normally. The release pa
 is already enabled—no Lua file, source edit, SDK or external observer required.
 Back up any earlier copy first; see [upgrade instructions](docs/INSTALL.md).
 
-Download the attached **`.pak`**, when published—not GitHub's automatic source
-archive. Source stays disabled by default; the player pak is a separate opt-in
-build. There is no installer or updater. Only Windows x64 game build **df2975**
-with the runtime identified in the report was tested; newer builds are unvalidated.
+[**Download the ready-to-use `.pak`**](https://github.com/U-Bahn-Sim-Berlin/Sws2JitCacheExperiment/releases/download/v0.1.0-experimental.1/Sws2JitCacheStandalone_v1.pak)
+([release notes and checksum](https://github.com/U-Bahn-Sim-Berlin/Sws2JitCacheExperiment/releases/tag/v0.1.0-experimental.1)).
+Do not use GitHub's automatic source archive for installation. Source stays
+disabled by default; the player pak is a separate opt-in build. There is no
+installer or updater. Only Windows x64 game build **df2975** with the runtime
+identified in the report was tested; newer builds are unvalidated.
 
 ## What the measurements show
 

@@ -1,5 +1,9 @@
 # Install and remove the experimental mod
 
+[**Download Sws2JitCacheStandalone_v1.pak**](https://github.com/U-Bahn-Sim-Berlin/Sws2JitCacheExperiment/releases/download/v0.1.0-experimental.1/Sws2JitCacheStandalone_v1.pak)
+and get the checksum from the
+[experimental release](https://github.com/U-Bahn-Sim-Berlin/Sws2JitCacheExperiment/releases/tag/v0.1.0-experimental.1).
+
 ## Before installing
 
 - Windows x64 only. Tested on game build **df2975**, LuaJIT 2.1.1695266395.

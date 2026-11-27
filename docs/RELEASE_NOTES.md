@@ -1,6 +1,7 @@
-# 0.1.0-experimental.1 — release candidate
+# 0.1.0-experimental.1 — experimental prerelease
 
-**Publication status:** prepared locally for review; not yet uploaded or tagged.
+**Publication status:** [published experimental prerelease](https://github.com/U-Bahn-Sim-Berlin/Sws2JitCacheExperiment/releases/tag/v0.1.0-experimental.1).
+Download the attached `.pak` and checksum, not GitHub's source archive.
 
 ## Player-facing package
 
